@@ -1,0 +1,17 @@
+# Saída que ./gerar.sh refaz
+*.fbx
+*.fbm/
+*.blend
+*.blend1
+/B3.png
+/Folhas.png
+/Bainhas.png
+ciclo/*-*.png
+variants/*-*.png
+nativas/*.png
+!nativas/Nativas.png
+novas/*.png
+nativas-leve/
+registros/
+.pillow/
+__pycache__/

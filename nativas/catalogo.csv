@@ -1,0 +1,37 @@
+modelo,nome,especie,FB,grupo,triangulos,largura_m,profundidade_m,altura_m
+GramaTapete_Pequena,Grama-tapete,Axonopus compressus,13039,Gramíneas e brejo,660,0.3535,0.3202,0.1096
+GramaTapete_Adulta,Grama-tapete,Axonopus compressus,13039,Gramíneas e brejo,3012,0.6418,0.6473,0.3395
+GramaTapete_Grupo,Grama-tapete,Axonopus compressus,13039,Gramíneas e brejo,6540,0.9401,0.9985,0.336
+CapimForquilha_Pequena,Capim-forquilha,Paspalum conjugatum,13446,Gramíneas e brejo,420,0.5042,0.3854,0.2199
+CapimForquilha_Adulta,Capim-forquilha,Paspalum conjugatum,13446,Gramíneas e brejo,1596,0.8766,0.8527,0.5761
+CapimForquilha_Grupo,Capim-forquilha,Paspalum conjugatum,13446,Gramíneas e brejo,3360,1.3381,1.4653,0.5914
+Junco_Pequena,Junco articulado,Cyperus articulatus,7174,Gramíneas e brejo,232,0.9061,1.0431,0.6683
+Junco_Adulta,Junco articulado,Cyperus articulatus,7174,Gramíneas e brejo,1510,1.6806,1.8247,1.1302
+Junco_Grupo,Junco articulado,Cyperus articulatus,7174,Gramíneas e brejo,3264,1.8791,2.0034,1.209
+Salsa_Pequena,Salsa-brava,Ipomoea asarifolia,7026,Rasteiras,312,0.6675,0.8228,0.2166
+Salsa_Adulta,Salsa-brava,Ipomoea asarifolia,7026,Rasteiras,1710,1.0736,1.1448,0.242
+Salsa_Grupo,Salsa-brava,Ipomoea asarifolia,7026,Rasteiras,3710,1.4797,1.4295,0.244
+Vedelia_Pequena,Vedélia,Sphagneticola trilobata,16304,Rasteiras,480,0.8359,0.8547,0.1989
+Vedelia_Adulta,Vedélia,Sphagneticola trilobata,16304,Rasteiras,1600,1.2101,1.0602,0.2653
+Vedelia_Grupo,Vedélia,Sphagneticola trilobata,16304,Rasteiras,3440,1.5224,1.47,0.2629
+Dormideira_Pequena,Dormideira,Mimosa pudica,83449,Rasteiras,1104,0.7634,0.8409,0.1628
+Dormideira_Adulta,Dormideira,Mimosa pudica,83449,Rasteiras,3600,1.2141,1.1527,0.2714
+Dormideira_Grupo,Dormideira,Mimosa pudica,83449,Rasteiras,7736,1.4951,1.5211,0.2844
+Chanana_Pequena,Chanana,Turnera subulata,21354,Arbustos,1856,0.4871,0.5481,0.4598
+Chanana_Adulta,Chanana,Turnera subulata,21354,Arbustos,5208,0.8676,1.0064,0.7718
+Chanana_Grupo,Chanana,Turnera subulata,21354,Arbustos,7144,1.207,1.1076,0.8909
+PimentaMacaco_Pequena,Pimenta-de-macaco,Piper aduncum,12738,Arbustos,1856,1.1693,1.3424,0.8776
+PimentaMacaco_Adulta,Pimenta-de-macaco,Piper aduncum,12738,Arbustos,4196,2.0326,2.2546,1.7108
+PimentaMacaco_Grupo,Pimenta-de-macaco,Piper aduncum,12738,Arbustos,5764,2.2793,2.2842,1.7844
+CanelaVelho_Pequena,Canela-de-velho,Miconia albicans,9668,Arbustos,1856,1.2374,1.4368,1.1695
+CanelaVelho_Adulta,Canela-de-velho,Miconia albicans,9668,Arbustos,5604,2.2179,2.3348,1.7162
+CanelaVelho_Grupo,Canela-de-velho,Miconia albicans,9668,Arbustos,7684,2.6956,2.5117,1.8629
+Heliconia_Pequena,Helicônia,Heliconia psittacorum,7962,Margem e água,388,0.9599,0.8414,0.9838
+Heliconia_Adulta,Helicônia,Heliconia psittacorum,7962,Margem e água,1572,1.6236,1.8739,1.765
+Heliconia_Grupo,Helicônia,Heliconia psittacorum,7962,Margem e água,2620,1.8861,2.0464,1.6796
+Aninga_Pequena,Aninga,Montrichardia linifera,5014,Margem e água,388,0.9876,1.01,0.8188
+Aninga_Adulta,Aninga,Montrichardia linifera,5014,Margem e água,1380,1.9893,2.2037,1.4531
+Aninga_Grupo,Aninga,Montrichardia linifera,5014,Margem e água,2300,2.4178,2.3954,1.4857
+Ninfeia_Pequena,Ninfeia,Nymphaea amazonum,10937,Margem e água,224,0.5536,0.5444,0.2665
+Ninfeia_Adulta,Ninfeia,Nymphaea amazonum,10937,Margem e água,672,1.2917,1.8191,0.2665
+Ninfeia_Grupo,Ninfeia,Nymphaea amazonum,10937,Margem e água,1120,1.8788,1.7206,0.2665
