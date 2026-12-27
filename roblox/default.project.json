@@ -1,0 +1,14 @@
+{
+  "name": "flora",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Flora": { "$path": "malhas" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Cliente": { "$path": "src/client" }
+      }
+    }
+  }
+}

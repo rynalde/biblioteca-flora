@@ -41,7 +41,7 @@ Escreva uma função em `novas.py` e acrescente o nome em `SPECIES`. As peças p
 
 ## Roblox
 
-A branch [`roblox`](../../tree/roblox) traz a adaptação para o Roblox: FBX em studs, malha compacta e cartões para ver a mata de longe.
+Esta é a branch da adaptação para o Roblox. Tudo dela está em [`roblox/`](roblox/README.md).
 
 ## Créditos
 
